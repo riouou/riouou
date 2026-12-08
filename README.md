@@ -22,7 +22,7 @@ Workflow     :: Git, Cursor, Claude Code, Antigravity
 #### Selected Builds
 - **Smart Waste Sorter** — 3-bin automated sorting prototype combining ESP32/Arduino, ultrasonic sensors, servo actuation, and YOLOv8 computer vision
 - **Interactive Game & Asset Pipelines** — End-to-end character modeling, VFX flipbook sheets, and UI systems bridging Blender and Roblox Studio
-- **Open-Source Tooling** — *(Pin your first public repo here once v0.1 ships)*
+- **[meshvet](https://github.com/riouou/meshvet)** — Open-source CLI + MCP server that lints and auto-fixes 3D assets and VFX flipbooks for Roblox, Godot, and Three.js via headless Blender (`pip install meshvet`)
 
 ---
 
